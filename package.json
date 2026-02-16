@@ -1,0 +1,9 @@
+{
+    "name": "bloodping-root",
+    "version": "1.0.0",
+    "description": "Root script to start BloodPing App",
+    "scripts": {
+        "start": "start_app.bat",
+        "setup": "cd server && npm install && cd ../client && npm install"
+    }
+}
